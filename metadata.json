@@ -1,0 +1,6 @@
+{
+  "name": "Sproutvale — Cozy 2D Virtual World & Visual Scripting Engine",
+  "description": "A Stardew-inspired cozy 2D pixel-art virtual world featuring Sprout Lands style visuals, autonomous AI-ready NPCs, scalable event-driven dialogues, visual scripting, and lightweight AI-friendly world blueprints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
